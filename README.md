@@ -55,9 +55,9 @@ Proyecto_3_Evaluacion_Proyectos_Inversion/
 ├── 01_Fuentes_Informacion/
 │
 ├── 02_Datos_Procesados/
-│   ├── Supuestos_Inversion.csv
-│   ├── Desglose_Inversion_Inicial.csv
-│   └── Ahorros_Proyectados.csv
+│   ├── Supuestos_Inversion.xlsx
+│   ├── Desglose_Inversion_Inicial.xlsx
+│   └── Ahorros_Proyectados.xlsx
 │
 ├── 03_Excel/
 │   └── Evaluacion_Inversion_Grupo_Bimbo_2027_2031.xlsx
